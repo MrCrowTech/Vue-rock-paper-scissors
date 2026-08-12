@@ -1,5 +1,28 @@
-# Vue 3 + Vite
+# Vue Rock Paper Scissors
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A clean, modern implementation of the classic Rock Paper Scissors game. Built with Vue 3 and the Composition API as a learning project.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## ✨ Features
+
+- Play Rock, Paper or Scissors against the computer
+- Score tracking for both player and computer
+- Visual feedback: the result message changes color (green for win, red for lose, orange for tie)
+- Reset button to start a new game
+- Responsive and modern UI with gradient background
+
+## 🛠️ Tech Stack
+
+- Vue 3 with Composition API (`<script setup>`)
+- Vite
+- JavaScript
+- CSS with custom properties and `scoped` styles
+- BEM-like component organization
+
+## 🚀 Getting Started
+
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/MrCrowTech/Vue-rock-paper-scissors.git
+cd Vue-rock-paper-scissors
+npm install
